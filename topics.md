@@ -577,7 +577,6 @@
 ## cpp 
 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [rapidfuzz/RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching in Python using various string metrics
 - [leaningtech/webvm](https://github.com/leaningtech/webvm) - Virtual Machine for the Web
 
 ## crawler 
@@ -1468,7 +1467,7 @@
 
 ## others 
 
-- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - 
+- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.
 - [YasserShkeir/django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit) - A flexible and efficient rate limiting library for Django applications
 - [moghtech/komodo](https://github.com/moghtech/komodo) - 🦎 a tool to build and deploy software on many servers 🦎
 - [dev-null-sh/dev-null.sh](https://github.com/dev-null-sh/dev-null.sh) - a social media for devs
