@@ -628,6 +628,7 @@
 
 ## database 
 
+- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.
 - [dbcli/pgcli](https://github.com/dbcli/pgcli) - Postgres CLI with autocompletion and syntax highlighting
 - [dymmond/edgy](https://github.com/dymmond/edgy) - The perfect ORM to work with complex databases
 - [dimitri/pgloader](https://github.com/dimitri/pgloader) - Migrate to PostgreSQL in a single command!
@@ -699,6 +700,8 @@
 
 ## django 
 
+- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.
+- [YasserShkeir/django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit) - A flexible and efficient rate limiting library for Django applications
 - [codingjoe/threadmill](https://github.com/codingjoe/threadmill) - Durable high-performance backend for Django's task framework.
 - [wemake-services/django-modern-rest](https://github.com/wemake-services/django-modern-rest) - Modern REST framework for Django with types and async support!
 - [labbhq/labb](https://github.com/labbhq/labb) - The reactive UI component library for Django
@@ -1467,8 +1470,6 @@
 
 ## others 
 
-- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.
-- [YasserShkeir/django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit) - A flexible and efficient rate limiting library for Django applications
 - [moghtech/komodo](https://github.com/moghtech/komodo) - 🦎 a tool to build and deploy software on many servers 🦎
 - [dev-null-sh/dev-null.sh](https://github.com/dev-null-sh/dev-null.sh) - a social media for devs
 - [django/channels](https://github.com/django/channels) - Developer-friendly asynchrony for Django
@@ -1653,6 +1654,7 @@
 
 ## postgresql 
 
+- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [plausible/analytics](https://github.com/plausible/analytics) - Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
 - [NikolayS/PgQue](https://github.com/NikolayS/PgQue) - PgQue – Zero-bloat Postgres queue built on top of on battle-proven Skype's PgQ. One SQL file to install, pg_cron to tick https://pgque.dev
@@ -1716,6 +1718,8 @@
 
 ## python 
 
+- [YasserShkeir/django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations) - Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.
+- [YasserShkeir/django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit) - A flexible and efficient rate limiting library for Django applications
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [datalab-to/chandra](https://github.com/datalab-to/chandra) - OCR model that handles complex tables, forms, handwriting with full layout.
 - [django-helpdesk/django-helpdesk](https://github.com/django-helpdesk/django-helpdesk) - A Django application to manage tickets for an internal helpdesk. Formerly known as Jutda Helpdesk.
