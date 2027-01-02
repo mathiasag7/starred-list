@@ -74,7 +74,7 @@
 
 ## Go 
 
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 - [authelia/authelia](https://github.com/authelia/authelia) - The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.
 - [juanfont/headscale](https://github.com/juanfont/headscale) - An open source, self-hosted implementation of the Tailscale control server
 - [formancehq/ledger](https://github.com/formancehq/ledger) - The programmable open source core ledger for fintech
